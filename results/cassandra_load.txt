@@ -1,0 +1,7 @@
+LOADED {"table": "similar_repos", "rows": 3344425, "seconds": 54.0}
+LOADED {"table": "user_recs", "rows": 1000000, "seconds": 9.4}
+LOADED {"table": "popular", "rows": 550, "seconds": 0.1}
+LOADED {"table": "repo_by_name", "rows": 9696418, "seconds": 79.6}
+LOADED {"table": "repo_spam", "rows": 3460327, "seconds": 43.4}
+LOADED {"table": "suspects", "rows": 100, "seconds": 0.7}
+LOAD SUMMARY [{"table": "similar_repos", "rows": 3344425, "seconds": 54.0}, {"table": "user_recs", "rows": 1000000, "seconds": 9.4}, {"table": "popular", "rows": 550, "seconds": 0.1}, {"table": "repo_by_name", "rows": 9696418, "seconds": 79.6}, {"table": "repo_spam", "rows": 3460327, "seconds": 43.4}, {"table": "suspects", "rows": 100, "seconds": 0.7}]

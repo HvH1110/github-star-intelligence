@@ -1,0 +1,16 @@
+type,events
+PushEvent,1136679100
+CreateEvent,216839983
+PullRequestEvent,115997589
+WatchEvent,75341160
+IssueCommentEvent,70773912
+IssuesEvent,49372278
+DeleteEvent,47846471
+PullRequestReviewEvent,36168719
+PullRequestReviewCommentEvent,22566316
+ForkEvent,18489823
+ReleaseEvent,10818546
+PublicEvent,6065188
+MemberEvent,6009635
+GollumEvent,2297037
+CommitCommentEvent,1343813

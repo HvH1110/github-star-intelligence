@@ -1,0 +1,9 @@
+scenario,basis,efficiency,cluster,cluster_usd_per_h,etl_h,total_h,compute_usd,raw_gz_storage_usd_month,parquet_storage_usd_month
+3 months (Feb-Apr 2025),measured events,1.0,1x n2-standard-4 + 4x n2-standard-8,2.516,0.26,0.59,1.49,,
+3 months (Feb-Apr 2025),measured events,0.5,1x n2-standard-4 + 4x n2-standard-8,2.516,0.53,0.85,2.15,,
+1 year (May 2024-Apr 2025),measured events and sizes,1.0,1x n2-standard-4 + 4x n2-standard-8,2.516,0.98,1.31,3.3,16.94,0.12
+1 year (May 2024-Apr 2025),measured events and sizes,0.5,1x n2-standard-4 + 4x n2-standard-8,2.516,1.96,2.29,5.77,16.94,0.12
+3 years (low),estimated events and sizes,1.0,1x n2-standard-4 + 4x n2-standard-8,2.516,2.43,2.76,6.95,45.0,0.32
+3 years (low),estimated events and sizes,0.5,1x n2-standard-4 + 4x n2-standard-8,2.516,4.86,5.19,13.07,45.0,0.32
+3 years (high),estimated events and sizes,1.0,1x n2-standard-4 + 4x n2-standard-8,2.516,2.7,3.03,7.63,45.0,0.32
+3 years (high),estimated events and sizes,0.5,1x n2-standard-4 + 4x n2-standard-8,2.516,5.41,5.73,14.43,45.0,0.32

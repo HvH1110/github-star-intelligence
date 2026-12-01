@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+gha_project.zip
+# secrets and data never go in the repo
+salt*.txt
+secret/
+*.json.gz
+*.parquet
+# report and slides are submitted separately
+*.docx
+*.pptx
+*.pdf

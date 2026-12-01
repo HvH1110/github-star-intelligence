@@ -1,0 +1,17 @@
+{
+ "measured": [
+  {
+   "files": 1,
+   "events": 280259,
+   "load_seconds": 54.6,
+   "peak_rss_gb": 8.64,
+   "dataframe_gb": 0.247
+  }
+ ],
+ "throughput": {
+  "raw_mb_per_s_single_thread": 145.2,
+  "events_per_s_single_thread": 35136
+ },
+ "estimate": {},
+ "ram_gb": 8.0
+}

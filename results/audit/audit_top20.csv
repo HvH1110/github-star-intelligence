@@ -1,0 +1,21 @@
+rank,repo,stars_feb_apr,stars_now,status_now,low_degree_share,burst_share,verdict,why
+1,phphleb/framework,183,194,live,1.0,0.22,undetermined,"live, maintained since 2019, 194 stars today; all Feb–Apr stargazers starred ≤ 2 repos"
+2,phphleb/hleb,177,256,live,1.0,0.2,undetermined,"live, maintained since 2019, 256 stars today; all Feb–Apr stargazers starred ≤ 2 repos"
+3,globalincx/JTrade,175,3,live,1.0,0.27,likely fake,"live, but only 3 stars today vs 175 gained in Feb–Apr 2025 (stars removed)"
+4,blinddumper/LayerEdgeBot,161,,gone,0.99,0.47,likely fake,repo and owner account both gone
+5,nihat99/teanikhat,150,95,live,0.77,0.27,likely fake,"live, but only 95 stars today vs 150 gained in Feb–Apr 2025 (stars removed)"
+6,gpt4-desktop/gpt4-desktop,117,,gone,1.0,0.18,likely fake,repo and owner account both gone
+7,P1geonD3v/Funny-Map-Extras,116,,gone,0.3,0.57,likely fake,repo and owner account both gone
+8,A1phaD3v/Oringo-Client,115,,gone,0.29,0.59,likely fake,repo and owner account both gone
+9,aml-download/aml-app-download,114,,gone,0.19,0.15,likely fake,repo and owner account both gone
+10,P1geonD3v/Taunahi-V3,108,,gone,0.26,0.56,likely fake,repo and owner account both gone
+11,aml-bot-free/aml-bot-free,105,,gone,0.26,0.14,likely fake,repo and owner account both gone
+12,aml-bot-app/aml-bot-app,103,,gone,0.22,0.15,likely fake,repo and owner account both gone
+13,worthwhilewea/kubestatus-operator,102,,gone,1.0,0.25,likely fake,repo and owner account both gone
+14,aml-bot-telegram/aml-bot-telegram,101,,gone,0.01,0.21,likely fake,repo and owner account both gone
+15,FreddyDeveloper/Multi-Word-Counter,100,,gone,0.01,0.14,likely fake,repo deleted or hidden; owner account still exists
+16,vycthor12/congenial-succotash,99,,gone,0.59,0.99,likely fake,repo and owner account both gone
+17,aml-bot-online/aml-bot-online,99,,gone,0.04,0.18,likely fake,repo and owner account both gone
+18,FreddyDeveloper/ClipBoard-Plus,99,,gone,0.0,0.14,likely fake,repo deleted or hidden; owner account still exists
+19,FreddyDeveloper/HTML-to-PDF-Converter,97,,gone,0.0,0.14,likely fake,repo deleted or hidden; owner account still exists
+20,FreddyDeveloper/Codewords,96,33,live,0.0,0.15,likely fake,"live, but only 33 stars today vs 96 gained in Feb–Apr 2025 (stars removed)"

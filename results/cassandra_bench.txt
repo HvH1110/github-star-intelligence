@@ -1,0 +1,2 @@
+similar_repos {'reads': 2000, 'p50_ms': 0.88, 'p95_ms': 1.77, 'p99_ms': 2.05}
+user_recs     {'reads': 2000, 'p50_ms': 0.76, 'p95_ms': 1.08, 'p99_ms': 1.3}
